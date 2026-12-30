@@ -1,0 +1,14 @@
+[General]
+
+# Enable the plugin.
+# Default: 0 (off)
+is_enabled=0
+
+# Fill the templates again every this many minutes: a changed text (the time, the load)
+# is put on the photo without a new photo, within the working hours, not more often than
+# overlay_interval of ePiframe. On e-Paper every change is a refresh of the panel: a
+# clock every minute wears it and flashes; choose e.g. 15 or more there.
+# 0: only at the photo change.
+# Value >= 0.
+# Default: 0
+refresh_minutes=0
